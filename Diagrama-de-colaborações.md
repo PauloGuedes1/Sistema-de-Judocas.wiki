@@ -1,1 +1,0 @@
-![diagrama de colaboradores](https://github.com/PauloGuedes1/Sistema-de-Judocas/blob/master/documentos/Diagrama%20de%20Colabora%E7%F5es.png)
