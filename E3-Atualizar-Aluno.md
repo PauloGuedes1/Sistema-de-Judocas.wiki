@@ -98,3 +98,34 @@ Número | Cenário
 |------|---------------|--------------------------------------|
 | TC01 | Jo            | Confirma atualização dos dados       |
 | TC02 | Joãoo         | Informa que dados inválidos foram fornecidos |
+
+## TC04
+
+### Ambiente
+
+* Aluno já estar cadastrado
+* Número de registro do aluno ser 124
+
+### Procedimento
+
+1. Selecionar opção "atualizar aluno"
+2. Fornece número de registro de aluno
+3. Fornece novos dados do aluno
+4. Seleciona a opção "atualizar dados"
+5. Fornece número de registro do aluno
+6. Fornece dados que faltaram
+7. Seleciona a opção "atualizar dados"
+
+### Valores
+
+|      | Nome do Aluno | CBJ | CBJ Digitado | Nome-Novo |
+|------|---------------|-----|--------------|-----------|
+| TC01 | Joãoo         | 124 |              | Jo        |
+| TC02 | Joãoo         | 124 |              | Jo        |
+
+### Resultados
+
+|      | Nome do Aluno | Mensagem do sistema                  |
+|------|---------------|--------------------------------------|
+| TC01 | Jo            | Confirma atualização dos dados       |
+| TC02 | Joãoo         | Informa que dados obrigatórios não foram fornecidos |
