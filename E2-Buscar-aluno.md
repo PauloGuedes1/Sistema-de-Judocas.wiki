@@ -40,7 +40,7 @@ Número | Cenário
 ### Ambiente
 
 * Aluno já estar cadastrado
-* Nome do aluno ser "Paulo"
+* Nome do aluno ser "João"
 
 ### Valores
 
