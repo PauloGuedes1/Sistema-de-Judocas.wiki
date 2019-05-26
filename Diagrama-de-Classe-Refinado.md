@@ -1,0 +1,1 @@
+![](https://github.com/Prof-Calebe/Sistema-de-Judocas/blob/master/documentos/DiagramasJude/Diagrama%20de%20Classes%20Expandido.png)
